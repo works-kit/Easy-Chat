@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1063104841037",
+    "project_id": "easy-chat-backend-efd15",
+    "storage_bucket": "easy-chat-backend-efd15.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1063104841037:android:5b4bee171eb37c8a66a304",
+        "android_client_info": {
+          "package_name": "com.multibahana.easychat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFpJd-ork-vMOP-mUvIKT3a08RqYHHHVE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
